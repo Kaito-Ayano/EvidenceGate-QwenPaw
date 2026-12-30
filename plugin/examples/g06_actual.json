@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "claim_id": "EXP-0006",
+  "title": "Sales rebate accrual — customer contract",
+  "category": "sales_rebate",
+  "case_type": "claim",
+  "scope": "in_scope",
+  "scope_matched": [],
+  "scope_matches": [],
+  "suggested_status": "insufficient_basis",
+  "recommendation_label": "INSUFFICIENT BASIS — HUMAN REVIEW REQUIRED",
+  "auto_approve_blocked": true,
+  "human_decision_required": true,
+  "redline": false,
+  "redline_codes": [],
+  "policy_exception": false,
+  "excess_cny": 0,
+  "evidence_gaps": [],
+  "route": "deep",
+  "flags": [],
+  "policy_hits": [],
+  "accounting_standards": [],
+  "auditing_standards": [],
+  "policy_ids": [],
+  "citations": [],
+  "citation_verification": {
+    "results": [],
+    "checked_question_type": "sales_rebate",
+    "checked_topics": [
+      "sales_rebate",
+      "revenue_recognition",
+      "customer_contract",
+      "rebate",
+      "audit_evidence",
+      "audit_documentation"
+    ],
+    "checked_citation_count": 0,
+    "checked_standard_citation_count": 0,
+    "citation_rationales": [],
+    "verification_scope": "existence_slot_applicability_and_evidence_presence_only",
+    "semantic_entailment_verified": false,
+    "all_standard_citations_verified": true,
+    "has_wrong_slot": false,
+    "has_missing_citation": false,
+    "has_not_applicable": false,
+    "has_missing_evidence": false
+  },
+  "citation_rationales": [],
+  "missing_standards": [
+    "IFRS 15"
+  ],
+  "codebook": [
+    {
+      "code": "INSUFFICIENT_BASIS",
+      "kind": "reason",
+      "label": "Insufficient controlled basis",
+      "meaning": "Packet reason code: a required controlled standard is not in the library, so no substitute is returned.",
+      "source": "packet reason code"
+    }
+  ],
+  "reasons": [
+    {
+      "code": "INSUFFICIENT_BASIS",
+      "message": "The named standard is not in the controlled library; do not substitute another standard.",
+      "missing_standards": [
+        "IFRS 15"
+      ]
+    }
+  ],
+  "boundary": "Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval."
+}

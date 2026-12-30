@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "claim_id": "EXP-0006",
+  "case_type": "claim",
+  "claim": {
+    "claim_id": "EXP-0006",
+    "title": "Sales rebate accrual — customer contract",
+    "vendor": "Internal — Sales",
+    "amount_cny": 95000,
+    "category": "sales_rebate",
+    "description": "Year-end accrual for volume rebates under a customer contract. The accounting treatment depends on IFRS 15 revenue recognition and variable consideration; the controlled accounting library does not include IFRS 15.",
+    "submitted_by": "J. Silva",
+    "approver": "L. Zhou",
+    "po": "N/A",
+    "explicit_standard": "IFRS 15",
+    "approval": {
+      "cfo_approved": true
+    },
+    "documents": [
+      "customer contract",
+      "rebate schedule",
+      "CFO approval"
+    ],
+    "missing_documents": []
+  }
+}

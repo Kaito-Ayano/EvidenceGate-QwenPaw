@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "claim_id": "EXP-0001",
+  "case_type": "claim",
+  "claim": {
+    "claim_id": "EXP-0001",
+    "title": "R&D contractor invoice — core platform rewrite",
+    "vendor": "Northridge Labs",
+    "amount_cny": 184000,
+    "category": "rd_contractor",
+    "description": "Contractor invoice for the core platform rewrite. Development phase started after an approved feasibility gate memo; a scope change was agreed by email but no signed change order is attached.",
+    "submitted_by": "M. Chen",
+    "approver": "L. Zhou",
+    "po": "PO-2026-0412",
+    "approval": {
+      "po_approved": true,
+      "signed_change_order": false,
+      "signed_gate_memo": true,
+      "approved_exception": false
+    },
+    "documents": [
+      "contract",
+      "purchase order",
+      "invoice",
+      "feasibility gate memo",
+      "email thread"
+    ],
+    "missing_documents": [
+      "signed change order"
+    ]
+  }
+}

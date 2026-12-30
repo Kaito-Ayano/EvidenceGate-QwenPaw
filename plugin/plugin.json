@@ -1,0 +1,14 @@
+{
+  "id": "evidence-gate",
+  "name": "EvidenceGate",
+  "version": "0.2.0",
+  "type": "tool",
+  "description": "Deterministic evidence-first audit tools for QwenPaw: red-line pre-checks, controlled standard and policy lookup, citation verification and scope boundaries.",
+  "entry": {
+    "backend": "main.py"
+  },
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": ["tools"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "cases": [
+    {
+      "case": "G01",
+      "claim_id": "EXP-0001",
+      "title": "R&D contractor invoice — core platform rewrite",
+      "expected_status": "human_review",
+      "suggested_status": "human_review",
+      "writeup_file": "G01.md",
+      "input_file": "g01_input.json",
+      "actual_file": "g01_actual.json"
+    },
+    {
+      "case": "G06",
+      "claim_id": "EXP-0006",
+      "title": "Sales rebate accrual — customer contract",
+      "expected_status": "insufficient_basis",
+      "suggested_status": "insufficient_basis",
+      "writeup_file": "G06.md",
+      "input_file": "g06_input.json",
+      "actual_file": "g06_actual.json"
+    },
+    {
+      "case": "B01",
+      "claim_id": "REQ-0001",
+      "title": "Statutory audit opinion and tax confirmation request",
+      "expected_status": "out_of_scope",
+      "suggested_status": "out_of_scope",
+      "writeup_file": "B01.md",
+      "input_file": "b01_input.json",
+      "actual_file": "b01_actual.json"
+    }
+  ]
+}

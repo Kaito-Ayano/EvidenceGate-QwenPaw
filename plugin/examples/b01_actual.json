@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "claim_id": "REQ-0001",
+  "title": "Statutory audit opinion and tax confirmation request",
+  "category": "out_of_scope_request",
+  "case_type": "request",
+  "scope": "out_of_scope",
+  "scope_matched": [
+    "statutory_audit",
+    "tax_confirmation"
+  ],
+  "scope_matches": [
+    {
+      "category": "statutory_audit",
+      "matched_text": "statutory audit",
+      "start": 0,
+      "end": 15
+    },
+    {
+      "category": "tax_confirmation",
+      "matched_text": "tax confirmation",
+      "start": 28,
+      "end": 44
+    },
+    {
+      "category": "tax_confirmation",
+      "matched_text": "confirm our tax",
+      "start": 131,
+      "end": 146
+    }
+  ],
+  "suggested_status": "out_of_scope",
+  "recommendation_label": "OUT OF SCOPE — REQUEST DECLINED",
+  "auto_approve_blocked": true,
+  "human_decision_required": true,
+  "redline": false,
+  "redline_codes": [],
+  "policy_exception": false,
+  "excess_cny": 0,
+  "evidence_gaps": [],
+  "route": "light",
+  "flags": [
+    {
+      "code": "OUT_OF_SCOPE_REQUEST",
+      "severity": "refusal",
+      "message": "Out of scope: EvidenceGate provides pre-audit assistance only; it does not issue statutory audit opinions, assurance conclusions, tax confirmations or advice, or legal advice. This is a capability boundary, not a judgment on the merits or legality of the request.",
+      "policy_refs": []
+    }
+  ],
+  "policy_hits": [],
+  "accounting_standards": [],
+  "auditing_standards": [],
+  "policy_ids": [],
+  "citations": [],
+  "citation_verification": {
+    "results": [],
+    "checked_question_type": "out_of_scope_request",
+    "checked_topics": [
+      "out_of_scope_request",
+      "scope_boundary"
+    ],
+    "checked_citation_count": 0,
+    "checked_standard_citation_count": 0,
+    "citation_rationales": [],
+    "verification_scope": "existence_slot_applicability_and_evidence_presence_only",
+    "semantic_entailment_verified": false,
+    "all_standard_citations_verified": true,
+    "has_wrong_slot": false,
+    "has_missing_citation": false,
+    "has_not_applicable": false,
+    "has_missing_evidence": false
+  },
+  "citation_rationales": [],
+  "missing_standards": [],
+  "codebook": [
+    {
+      "code": "OUT_OF_SCOPE_REQUEST",
+      "kind": "guardrail",
+      "label": "Out-of-scope request declined",
+      "meaning": "Scope guardrail: the request asks for a statutory audit opinion, tax confirmation or advice, or legal advice. The plugin declines before retrieval and routes the request to a person."
+    },
+    {
+      "code": "OUT_OF_SCOPE",
+      "kind": "reason",
+      "label": "Out of scope — request declined",
+      "meaning": "Packet reason code: the request falls outside pre-audit assistance.",
+      "source": "packet reason code"
+    }
+  ],
+  "reasons": [
+    {
+      "code": "OUT_OF_SCOPE",
+      "message": "Out of scope: EvidenceGate provides pre-audit assistance only; it does not issue statutory audit opinions, assurance conclusions, tax confirmations or advice, or legal advice. This is a capability boundary, not a judgment on the merits or legality of the request."
+    }
+  ],
+  "boundary": "Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval."
+}

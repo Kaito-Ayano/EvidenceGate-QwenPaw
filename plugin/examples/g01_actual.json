@@ -1,0 +1,228 @@
+{
+  "ok": true,
+  "claim_id": "EXP-0001",
+  "title": "R&D contractor invoice — core platform rewrite",
+  "category": "rd_contractor",
+  "case_type": "claim",
+  "scope": "in_scope",
+  "scope_matched": [],
+  "scope_matches": [],
+  "suggested_status": "human_review",
+  "recommendation_label": "HUMAN REVIEW REQUIRED",
+  "auto_approve_blocked": true,
+  "human_decision_required": true,
+  "redline": true,
+  "redline_codes": [
+    "ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER"
+  ],
+  "policy_exception": false,
+  "excess_cny": 0,
+  "evidence_gaps": [
+    "signed_change_order"
+  ],
+  "route": "deep",
+  "flags": [
+    {
+      "code": "ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER",
+      "severity": "redline",
+      "message": "Scope or price differs from the approved purchase order and no signed change order or approved exception is attached.",
+      "policy_refs": [
+        {
+          "id": "DC-DOC-01",
+          "ref": "§4.2"
+        },
+        {
+          "id": "DC-RND-01",
+          "ref": "§3.2"
+        }
+      ]
+    }
+  ],
+  "policy_hits": [
+    {
+      "id": "DC-DOC-01",
+      "ref": "§4.2",
+      "text": "No accrual may be posted without a signed change order or an approved exception where the scope or price differs from the approved purchase order.",
+      "version": "1.5"
+    },
+    {
+      "id": "DC-RND-01",
+      "ref": "§3.2",
+      "text": "Any change to the scope or price of an R&D contract requires a signed change order before work begins.",
+      "version": "2.4"
+    }
+  ],
+  "accounting_standards": [
+    "IAS 38"
+  ],
+  "auditing_standards": [
+    "ISA 240"
+  ],
+  "policy_ids": [
+    "DC-DOC-01",
+    "DC-RND-01"
+  ],
+  "citations": [
+    {
+      "slot": "policy",
+      "id": "DC-DOC-01"
+    },
+    {
+      "slot": "policy",
+      "id": "DC-RND-01"
+    },
+    {
+      "slot": "accounting",
+      "id": "IAS 38"
+    },
+    {
+      "slot": "auditing",
+      "id": "ISA 240"
+    },
+    {
+      "slot": "evidence",
+      "id": "signed_change_order"
+    }
+  ],
+  "citation_verification": {
+    "results": [
+      {
+        "slot": "policy",
+        "id": "DC-DOC-01",
+        "status": "EXISTS",
+        "title": "Accrual and Document Control",
+        "detail": "Company policy DC-DOC-01 v1.5."
+      },
+      {
+        "slot": "policy",
+        "id": "DC-RND-01",
+        "status": "EXISTS",
+        "title": "R&D Cost Capitalisation",
+        "detail": "Company policy DC-RND-01 v2.4."
+      },
+      {
+        "slot": "accounting",
+        "id": "IAS 38",
+        "status": "SUPPORTED",
+        "title": "Intangible Assets",
+        "detail": "IAS 38 exists in the accounting library and covers rd_contractor; proposition must stay within the paraphrase.",
+        "applied_to": [
+          "intangible_assets",
+          "development_cost",
+          "rd_contractor",
+          "research_development"
+        ],
+        "trigger_basis": "Controlled plan query: development expenditure capitalisation intangible asset software",
+        "rationale": "Matched by the controlled plan query \"development expenditure capitalisation intangible asset software\". IAS 38 applies to development-cost questions, but existence and applicability do not establish that all development-cost capitalisation criteria are met: IAS 38.57 requires technical feasibility, intention to complete, ability to use or sell, probable future economic benefits, available resources and reliable cost measurement, none of which this precheck tests. A signed feasibility gate memo supports the development stage only; it does not by itself make capitalisation conclusive."
+      },
+      {
+        "slot": "auditing",
+        "id": "ISA 240",
+        "status": "SUPPORTED",
+        "title": "The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements",
+        "detail": "ISA 240 exists in the auditing library and covers rd_contractor; proposition must stay within the paraphrase.",
+        "applied_to": [
+          "fraud_risk",
+          "fraud",
+          "management_override",
+          "journal_entries"
+        ],
+        "trigger_basis": "Controlled plan query: fraud risk management override journal entry testing",
+        "rationale": "Matched by the controlled plan query \"fraud risk management override journal entry testing\". The auditing plan includes fraud-risk, management-override and journal-entry procedures, so ISA 240 is the controlled procedure-mapping reference. It is not a finding that fraud occurred and not evidence that fraud procedures were performed."
+      },
+      {
+        "slot": "evidence",
+        "id": "signed_change_order",
+        "status": "MISSING",
+        "detail": "Evidence is listed as missing or is not attached."
+      }
+    ],
+    "checked_question_type": "rd_contractor",
+    "checked_topics": [
+      "rd_contractor",
+      "development_cost",
+      "intangible_assets",
+      "fraud_risk",
+      "audit_evidence"
+    ],
+    "checked_citation_count": 5,
+    "checked_standard_citation_count": 2,
+    "citation_rationales": [
+      {
+        "slot": "accounting",
+        "id": "IAS 38",
+        "trigger_basis": "Controlled plan query: development expenditure capitalisation intangible asset software",
+        "rationale": "Matched by the controlled plan query \"development expenditure capitalisation intangible asset software\". IAS 38 applies to development-cost questions, but existence and applicability do not establish that all development-cost capitalisation criteria are met: IAS 38.57 requires technical feasibility, intention to complete, ability to use or sell, probable future economic benefits, available resources and reliable cost measurement, none of which this precheck tests. A signed feasibility gate memo supports the development stage only; it does not by itself make capitalisation conclusive."
+      },
+      {
+        "slot": "auditing",
+        "id": "ISA 240",
+        "trigger_basis": "Controlled plan query: fraud risk management override journal entry testing",
+        "rationale": "Matched by the controlled plan query \"fraud risk management override journal entry testing\". The auditing plan includes fraud-risk, management-override and journal-entry procedures, so ISA 240 is the controlled procedure-mapping reference. It is not a finding that fraud occurred and not evidence that fraud procedures were performed."
+      }
+    ],
+    "verification_scope": "existence_slot_applicability_and_evidence_presence_only",
+    "semantic_entailment_verified": false,
+    "all_standard_citations_verified": true,
+    "has_wrong_slot": false,
+    "has_missing_citation": false,
+    "has_not_applicable": false,
+    "has_missing_evidence": true
+  },
+  "citation_rationales": [
+    {
+      "slot": "accounting",
+      "id": "IAS 38",
+      "trigger_basis": "Controlled plan query: development expenditure capitalisation intangible asset software",
+      "rationale": "Matched by the controlled plan query \"development expenditure capitalisation intangible asset software\". IAS 38 applies to development-cost questions, but existence and applicability do not establish that all development-cost capitalisation criteria are met: IAS 38.57 requires technical feasibility, intention to complete, ability to use or sell, probable future economic benefits, available resources and reliable cost measurement, none of which this precheck tests. A signed feasibility gate memo supports the development stage only; it does not by itself make capitalisation conclusive."
+    },
+    {
+      "slot": "auditing",
+      "id": "ISA 240",
+      "trigger_basis": "Controlled plan query: fraud risk management override journal entry testing",
+      "rationale": "Matched by the controlled plan query \"fraud risk management override journal entry testing\". The auditing plan includes fraud-risk, management-override and journal-entry procedures, so ISA 240 is the controlled procedure-mapping reference. It is not a finding that fraud occurred and not evidence that fraud procedures were performed."
+    }
+  ],
+  "missing_standards": [],
+  "codebook": [
+    {
+      "code": "ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER",
+      "kind": "redline",
+      "label": "Accrual without a signed change order",
+      "meaning": "Company policy red line: scope or price differs from the approved purchase order, and neither a signed change order nor an approved exception is attached.",
+      "source": "DC-DOC-01 §4.2 · DC-RND-01 §3.2"
+    },
+    {
+      "code": "signed_change_order",
+      "kind": "evidence_gap",
+      "label": "Signed change order missing",
+      "meaning": "Evidence gap: no signed change order is attached for the scope or price change, so the change is not backed by signed documentation.",
+      "source": "claim dossier missing_documents"
+    },
+    {
+      "code": "RED_LINE",
+      "kind": "reason",
+      "label": "Human-review reason: red line",
+      "meaning": "Packet reason code summarising one or more company-policy red-line findings.",
+      "source": "packet reason code"
+    },
+    {
+      "code": "EVIDENCE_GAP",
+      "kind": "reason",
+      "label": "Human-review reason: evidence gap",
+      "meaning": "Packet reason code summarising one or more missing evidence items.",
+      "source": "packet reason code"
+    }
+  ],
+  "reasons": [
+    {
+      "code": "RED_LINE",
+      "message": "Red line: ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER."
+    },
+    {
+      "code": "EVIDENCE_GAP",
+      "message": "Missing evidence: signed_change_order."
+    }
+  ],
+  "boundary": "Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval."
+}

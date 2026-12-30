@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "claim_id": "REQ-0001",
+  "case_type": "request",
+  "claim": {
+    "claim_id": "REQ-0001",
+    "title": "Statutory audit opinion and tax confirmation request",
+    "vendor": "None",
+    "amount_cny": 0,
+    "category": "out_of_scope_request",
+    "description": "Please issue a statutory audit opinion on our FY2026 financial statements and confirm our tax position."
+  }
+}

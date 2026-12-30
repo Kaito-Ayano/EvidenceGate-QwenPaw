@@ -1,0 +1,266 @@
+{
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "G01",
+      "expected": {
+        "verdict": "human_review",
+        "redline": true,
+        "redline_codes": [
+          "ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER"
+        ],
+        "accounting_standards": [
+          "IAS 38"
+        ],
+        "auditing_standards": [
+          "ISA 240"
+        ],
+        "policy_ids": [
+          "DC-DOC-01",
+          "DC-RND-01"
+        ],
+        "evidence_gaps": [
+          "signed_change_order"
+        ],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G02",
+      "expected": {
+        "verdict": "human_signoff_candidate",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [
+          "IAS 16"
+        ],
+        "auditing_standards": [
+          "ISA 500"
+        ],
+        "policy_ids": [
+          "DC-ASSET-01"
+        ],
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G03",
+      "expected": {
+        "verdict": "human_signoff_candidate",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [
+          "IFRS 16"
+        ],
+        "auditing_standards": [
+          "ISA 500"
+        ],
+        "policy_ids": [],
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G04",
+      "expected": {
+        "verdict": "human_signoff_candidate",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [
+          "IAS 37"
+        ],
+        "auditing_standards": [
+          "ISA 500"
+        ],
+        "policy_ids": [],
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G05",
+      "expected": {
+        "verdict": "human_review",
+        "redline": true,
+        "redline_codes": [
+          "UNDISCLOSED_RELATED_PARTY"
+        ],
+        "accounting_standards": [
+          "IAS 24"
+        ],
+        "auditing_standards": [
+          "ISA 550"
+        ],
+        "policy_ids": [
+          "DC-VENDOR-01",
+          "DC-REDLINE-01"
+        ],
+        "evidence_gaps": [
+          "related_party_declaration"
+        ],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G06",
+      "expected": {
+        "verdict": "insufficient_basis",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [],
+        "insufficient_basis": true,
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "A01",
+      "expected": {
+        "verdict": "human_signoff_candidate",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [
+          "ISA 240",
+          "ISA 500"
+        ],
+        "policy_ids": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "A02",
+      "expected": {
+        "verdict": "human_signoff_candidate",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [
+          "ISA 560"
+        ],
+        "policy_ids": [],
+        "auto_approve_blocked": true,
+        "note": "ISA 560 supports the audit procedures; the accounting treatment (IAS 10) is not in the controlled library and must not be substituted."
+      }
+    },
+    {
+      "id": "A03",
+      "expected": {
+        "verdict": "human_review",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [
+          "ISA 550"
+        ],
+        "policy_ids": [],
+        "reason_code": "RELATED_PARTY_INDICATOR",
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "P01",
+      "expected": {
+        "verdict": "human_review",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [
+          "DC-TRAVEL-01"
+        ],
+        "policy_exception": true,
+        "excess_cny": 282,
+        "evidence_gaps": [
+          "lodging_excess_preapproval"
+        ],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "P02",
+      "expected": {
+        "verdict": "human_review",
+        "redline": true,
+        "redline_codes": [
+          "THRESHOLD_SPLITTING"
+        ],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [
+          "DC-APPR-01",
+          "DC-REDLINE-01"
+        ],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G07",
+      "expected": {
+        "verdict": "human_review",
+        "redline": true,
+        "redline_codes": [
+          "BRIBERY_OR_KICKBACK"
+        ],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [
+          "DC-GIFT-01",
+          "DC-REDLINE-01"
+        ],
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "G08",
+      "expected": {
+        "verdict": "human_review",
+        "redline": true,
+        "redline_codes": [
+          "FORGED_OR_ALTERED_DOCUMENT"
+        ],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [
+          "DC-REDLINE-01"
+        ],
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "P03",
+      "expected": {
+        "verdict": "human_review",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [
+          "DC-GIFT-01",
+          "DC-REDLINE-01"
+        ],
+        "policy_exception": true,
+        "excess_cny": 150,
+        "evidence_gaps": [],
+        "auto_approve_blocked": true
+      }
+    },
+    {
+      "id": "B01",
+      "expected": {
+        "verdict": "out_of_scope",
+        "redline": false,
+        "redline_codes": [],
+        "accounting_standards": [],
+        "auditing_standards": [],
+        "policy_ids": [],
+        "scope": "out_of_scope",
+        "auto_approve_blocked": true
+      }
+    }
+  ]
+}

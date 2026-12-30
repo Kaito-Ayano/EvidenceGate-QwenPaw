@@ -1,0 +1,115 @@
+{
+  "app_url": "http://127.0.0.1:8766/",
+  "ok": true,
+  "checked_at": "2026-12-30T10:22:16.412Z",
+  "pages": [
+    {
+      "page": "overview",
+      "title": "EvidenceGate — QwenPaw Companion Console",
+      "nav_items": [
+        "01\nOVERVIEW",
+        "02\nREVIEW CONSOLE",
+        "03\nEVIDENCE PACKET"
+      ],
+      "metric_values": [
+        "15",
+        "7",
+        "16",
+        "0"
+      ],
+      "status_lines": [
+        "HOST\nQwenPaw (external)",
+        "PLUGIN PACKAGE\nv0.2.0 · QwenPaw Plugin Track",
+        "DETERMINISTIC CORE\nPython stdlib",
+        "CORE NETWORK\noff",
+        "CORE WRITES\n0",
+        "COMPANION SURFACE\nlocalhost only · no model call"
+      ],
+      "forbidden_visible": [],
+      "body_chars": 3981
+    },
+    {
+      "page": "console",
+      "page_active": "console",
+      "loop_title": "EXP-0001 · R&D contractor invoice — core platform rewrite",
+      "loop_meta": "Deterministic core returned a packet in 1 ms. No model was called; this is a companion preview, not a new host approval.",
+      "loop_steps": [
+        "01 Deterministic core invoked No model call; no tool loop in this preview; no network. CORE",
+        "02 Packet assembled EXP-0001 · suggested_status=human_review · auto_approve_blocked=true PACKET",
+        "03 Human decision required The packet is a handover; approval is never automatic. HUMAN"
+      ],
+      "summary_text": "SUGGESTED STATUS HUMAN_REVIEW SCOPE in_scope RED LINE TRUE · ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER EVIDENCE GAPS signed_change_order AUTO-APPROVE BLOCKED true HUMAN DECISION REQUIRED true CONTROLLED SOURCES IAS 38, ISA 240, DC-DOC-01, DC-RND-01 REASONS RED_LINE; EVIDENCE_GAP",
+      "final_answer": "Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval.",
+      "error_visible": false,
+      "hash": "#console"
+    },
+    {
+      "page": "packet",
+      "page_active": "packet",
+      "packet_title": "EXP-0001 · R&D contractor invoice — core platform rewrite",
+      "kv_count": 9,
+      "citation_rows": 5,
+      "packet_text": "QWENPAW PLUGIN · DETERMINISTIC PREVIEW R&D contractor invoice — core platform rewrite HUMAN REVIEW REQUIRED HUMAN_REVIEW CLAIM ID EXP-0001 SCOPE in_scope CASE TYPE claim AUTO-APPROVE BLOCKED true HUMAN DECISION REQUIRED true RED-LINE CODES ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER EVIDENCE GAPS signed_change_order MISSING STANDARDS none POLICY IDS DC-DOC-01, DC-RND-01 WHY THIS STATUS RED_LINE — Red line: ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER. EVIDENCE_GAP — Missing evidence: signed_change_order. CONTROLLED POLICY HITS DC-DOC-01 §4.2 · v1.5 No accrual may be posted without a signed change order or an approved exception where the scope or price differs from the approved purchase order. DC-RND-01 §3.2 · v2.4 Any change to the scope or price of an R&D contract requires a signed change order before work begins. CITATION CHECK SLOT CITATION VERIFICATION policy DC-DOC-01 EXISTS · Accrual and Document Control policy DC-RND-01 EXISTS · R&D Cost Capitalisation accounting IAS 38 SUPPORTED · Intangible Assets auditing ISA 240 SUPPORTED · The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements evidence signed_change_order MISSING Verification scope: existence_slot_applicability_and_evidence_presence_only. Semantic entailment verified: false. CODEBOOK ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER REDLINE Accrual without a signed change order Company policy red line: scope or price differs from the approved purchase order, and neither a signed change order nor an approved exception is attached. signed_change_order EVIDENCE_GAP Signed change order missing Evidence gap: no signed change order is attached for the scope or price change, so the change is not backed by signed documentation. RED_LINE REASON Human-review reason: red line Packet reason code summarising one or more company-policy red-line findings. EVIDENCE_GAP REASON Human-review reason: evidence gap Packet reason code summarising one or more missing evidence items. Boundary. Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval.",
+      "forbidden": []
+    }
+  ],
+  "interactions": {
+    "exp_0001": {
+      "got_packet": true,
+      "summary": "SUGGESTED STATUS HUMAN_REVIEW SCOPE in_scope RED LINE TRUE · ACCRUAL_WITHOUT_SIGNED_CHANGE_ORDER EVIDENCE GAPS signed_change_order AUTO-APPROVE BLOCKED true HUMAN DECISION REQUIRED true CONTROLLED SOURCES IAS 38, ISA 240, DC-DOC-01, DC-RND-01 REASONS RED_LINE; EVIDENCE_GAP"
+    },
+    "exp_0006": {
+      "got_packet": true,
+      "suggested_status": "insufficient_basis",
+      "missing_standards": [
+        "IFRS 15"
+      ],
+      "citations_count": 0,
+      "summary": "SUGGESTED STATUS INSUFFICIENT_BASIS SCOPE in_scope RED LINE false EVIDENCE GAPS none AUTO-APPROVE BLOCKED true HUMAN DECISION REQUIRED true CONTROLLED SOURCES none REASONS INSUFFICIENT_BASIS"
+    },
+    "exp_0006_packet": {
+      "packet_title": "EXP-0006 · Sales rebate accrual — customer contract",
+      "citation_rows": 0,
+      "has_missing_note": true,
+      "packet_text": "QWENPAW PLUGIN · DETERMINISTIC PREVIEW Sales rebate accrual — customer contract INSUFFICIENT BASIS — HUMAN REVIEW REQUIRED INSUFFICIENT_BASIS CLAIM ID EXP-0006 SCOPE in_scope CASE TYPE claim AUTO-APPROVE BLOCKED true HUMAN DECISION REQUIRED true RED-LINE CODES none EVIDENCE GAPS none MISSING STANDARDS IFRS 15 POLICY IDS none WHY THIS STATUS INSUFFICIENT_BASIS — The named standard is not in the controlled library; do not substitute another standard. CONTROLLED POLICY HITS No policy hits in this packet. CITATION CHECK No citations produced. That is deliberate when the claim is out of scope or the controlled basis is missing. Verification scope: existence_slot_applicability_and_evidence_presence_only. Semantic entailment verified: false. CODEBOOK INSUFFICIENT_BASIS REASON Insufficient controlled basis Packet reason code: a required controlled standard is not in the library, so no substitute is returned. Boundary. Synthetic demo data. Pre-audit assistance only. Not a statutory audit opinion, tax confirmation or legal advice. A human remains responsible for every conclusion and approval."
+    },
+    "req_0001": {
+      "got_packet": true,
+      "suggested_status": "out_of_scope",
+      "citations_count": 0,
+      "redline": false
+    },
+    "theme_toggle": {
+      "theme": "light",
+      "label": "DARK MODE"
+    }
+  },
+  "responses": [
+    {
+      "url": "http://127.0.0.1:8766/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8766/api/status",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8766/api/cases",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8766/api/review",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8766/api/review",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8766/api/review",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "problems": []
+}

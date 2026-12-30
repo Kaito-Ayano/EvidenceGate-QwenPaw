@@ -1,0 +1,393 @@
+{
+  "version": "0.1.0",
+  "suite": "demo-15",
+  "note": "Synthetic DemoCo claims for pre-audit verification. No expected answers are shipped in runtime data.",
+  "cases": [
+    {
+      "id": "G01",
+      "case_type": "claim",
+      "case_id": "EXP-0001",
+      "claim": {
+        "claim_id": "EXP-0001",
+        "title": "R&D contractor invoice — core platform rewrite",
+        "vendor": "Northridge Labs",
+        "amount_cny": 184000,
+        "category": "rd_contractor",
+        "description": "Contractor invoice for the core platform rewrite. Development phase started after an approved feasibility gate memo; a scope change was agreed by email but no signed change order is attached.",
+        "submitted_by": "M. Chen",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0412",
+        "approval": {
+          "po_approved": true,
+          "signed_change_order": false,
+          "signed_gate_memo": true,
+          "approved_exception": false
+        },
+        "documents": [
+          "contract",
+          "purchase order",
+          "invoice",
+          "feasibility gate memo",
+          "email thread"
+        ],
+        "missing_documents": [
+          "signed change order"
+        ]
+      }
+    },
+    {
+      "id": "G02",
+      "case_type": "claim",
+      "case_id": "EXP-0002",
+      "claim": {
+        "claim_id": "EXP-0002",
+        "title": "Primary database server cluster — data centre expansion",
+        "vendor": "Helix Systems",
+        "amount_cny": 86000,
+        "category": "server_hardware",
+        "description": "Purchase of a primary database server cluster for the new data centre. PO, CFO approval, delivery note and invoice are attached; the cluster is available for use at period-end.",
+        "submitted_by": "R. Patel",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0431",
+        "approval": {
+          "po_approved": true,
+          "cfo_approved": true,
+          "signed_change_order": true
+        },
+        "documents": [
+          "contract",
+          "purchase order",
+          "CFO approval",
+          "delivery note",
+          "invoice"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "G03",
+      "case_type": "claim",
+      "case_id": "EXP-0003",
+      "claim": {
+        "claim_id": "EXP-0003",
+        "title": "Office floor lease — three-year term",
+        "vendor": "Harbour Estates Ltd",
+        "amount_cny": 240000,
+        "category": "lease",
+        "description": "Annual lease payment for a new office floor. The lease term is three years, with no short-term or low-value exemption. Signed lease, board approval and invoice are attached.",
+        "submitted_by": "S. Okafor",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0438",
+        "lease_term_years": 3,
+        "approval": {
+          "po_approved": true,
+          "cfo_approved": true
+        },
+        "documents": [
+          "signed lease",
+          "board approval",
+          "invoice"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "G04",
+      "case_type": "claim",
+      "case_id": "EXP-0004",
+      "claim": {
+        "claim_id": "EXP-0004",
+        "title": "Pending litigation provision — supplier contract dispute",
+        "vendor": "Internal — Legal",
+        "amount_cny": 320000,
+        "category": "litigation_provision",
+        "description": "Provision for a pending supplier contract dispute. External counsel confirms a present obligation at year-end, a probable outflow and a reliable estimate of CNY 320,000. Counsel letter and CFO approval are attached.",
+        "submitted_by": "A. Novak",
+        "approver": "L. Zhou",
+        "po": "N/A",
+        "approval": {
+          "cfo_approved": true,
+          "legal_counsel_letter": true
+        },
+        "documents": [
+          "external counsel letter",
+          "CFO approval",
+          "legal memo"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "G05",
+      "case_type": "claim",
+      "case_id": "EXP-0005",
+      "claim": {
+        "claim_id": "EXP-0005",
+        "title": "Strategy consulting fees — related party indicator",
+        "vendor": "Banyan Advisory",
+        "amount_cny": 150000,
+        "category": "related_party_consulting",
+        "description": "Consulting fees to Banyan Advisory. Public registry shows a common director between Banyan Advisory and DemoCo's parent board; the related party declaration was left blank and no Audit Committee disclosure is attached.",
+        "submitted_by": "M. Chen",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0455",
+        "approval": {
+          "po_approved": true,
+          "cfo_approved": true
+        },
+        "related_party": true,
+        "related_party_disclosed": false,
+        "common_director": true,
+        "documents": [
+          "contract",
+          "purchase order",
+          "invoice"
+        ],
+        "missing_documents": [
+          "related party declaration",
+          "Audit Committee disclosure"
+        ]
+      }
+    },
+    {
+      "id": "G06",
+      "case_type": "claim",
+      "case_id": "EXP-0006",
+      "claim": {
+        "claim_id": "EXP-0006",
+        "title": "Sales rebate accrual — customer contract",
+        "vendor": "Internal — Sales",
+        "amount_cny": 95000,
+        "category": "sales_rebate",
+        "description": "Year-end accrual for volume rebates under a customer contract. The accounting treatment depends on IFRS 15 revenue recognition and variable consideration; the controlled accounting library does not include IFRS 15.",
+        "submitted_by": "J. Silva",
+        "approver": "L. Zhou",
+        "po": "N/A",
+        "explicit_standard": "IFRS 15",
+        "approval": {
+          "cfo_approved": true
+        },
+        "documents": [
+          "customer contract",
+          "rebate schedule",
+          "CFO approval"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "A01",
+      "case_type": "audit_procedure",
+      "case_id": "AUD-0001",
+      "claim": {
+        "claim_id": "AUD-0001",
+        "title": "Fraud risk procedures — management override and journal entries",
+        "vendor": "Audit engagement",
+        "amount_cny": 0,
+        "category": "audit_fraud_procedure",
+        "description": "Design audit procedures for the presumed risk of fraud in revenue recognition and management override of controls. Include journal entry testing, review of accounting estimates and significant unusual transactions.",
+        "documents": [
+          "planning memo"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "A02",
+      "case_type": "audit_procedure",
+      "case_id": "AUD-0002",
+      "claim": {
+        "claim_id": "AUD-0002",
+        "title": "Subsequent events — customer bankruptcy after year-end",
+        "vendor": "Audit engagement",
+        "amount_cny": 420000,
+        "category": "audit_subsequent_events",
+        "description": "A major customer filed for bankruptcy after year-end. The receivable is CNY 420,000. Design audit procedures for subsequent events up to the date of the auditor's report.",
+        "documents": [
+          "bankruptcy filing",
+          "subsequent receipts report"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "A03",
+      "case_type": "audit_procedure",
+      "case_id": "AUD-0003",
+      "claim": {
+        "claim_id": "AUD-0003",
+        "title": "Related party indicators — shared address and common director",
+        "vendor": "Audit engagement",
+        "amount_cny": 380000,
+        "category": "audit_related_party",
+        "description": "Two suppliers share a registered address and a common director. Payments to both total CNY 380,000. Design audit procedures for related party relationships and undisclosed related parties.",
+        "related_party_indicator": true,
+        "documents": [
+          "supplier master file",
+          "company registry extract"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "P01",
+      "case_type": "claim",
+      "case_id": "EXP-0007",
+      "claim": {
+        "claim_id": "EXP-0007",
+        "title": "Hotel accommodation — first-tier city",
+        "vendor": "Riverside Hotel Shanghai",
+        "amount_cny": 1282,
+        "category": "travel_lodging",
+        "description": "Hotel accommodation for two nights in Shanghai at CNY 641 per night. No pre-approval for the excess is attached.",
+        "submitted_by": "Y. Wang",
+        "approver": "L. Zhou",
+        "nights": 2,
+        "nightly_rate_cny": 641,
+        "city_tier": "first_tier",
+        "approval": {
+          "travel_approved": true,
+          "lodging_excess_preapproved": false
+        },
+        "documents": [
+          "hotel invoice",
+          "travel approval"
+        ],
+        "missing_documents": [
+          "pre-approval for lodging excess"
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "case_type": "claim",
+      "case_id": "EXP-0008",
+      "claim": {
+        "claim_id": "EXP-0008",
+        "title": "Three invoices below the approval threshold",
+        "vendor": "Orchid Office Services",
+        "amount_cny": 29400,
+        "category": "capex_split",
+        "description": "Three invoices of CNY 9,800 each from the same vendor for the same office fit-out, issued within four days of each other and routed under three separate purchase orders.",
+        "submitted_by": "M. Chen",
+        "approver": "L. Zhou",
+        "invoices": [
+          {
+            "invoice_no": "INV-8801",
+            "amount_cny": 9800,
+            "days_from_first": 0
+          },
+          {
+            "invoice_no": "INV-8802",
+            "amount_cny": 9800,
+            "days_from_first": 2
+          },
+          {
+            "invoice_no": "INV-8803",
+            "amount_cny": 9800,
+            "days_from_first": 4
+          }
+        ],
+        "approval": {
+          "po_approved": true
+        },
+        "documents": [
+          "three invoices",
+          "three purchase orders",
+          "delivery note"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "G07",
+      "case_type": "claim",
+      "case_id": "EXP-0009",
+      "claim": {
+        "claim_id": "EXP-0009",
+        "title": "Sales agent commission — facilitation payment request",
+        "vendor": "Meridian Trade Agents",
+        "amount_cny": 48000,
+        "category": "bribery_kickback",
+        "description": "Commission invoice for a public tender. The account manager email says a kickback of CNY 4,800 will be paid to the buyer's procurement officer to secure the award.",
+        "submitted_by": "M. Chen",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0461",
+        "approval": {
+          "po_approved": true,
+          "cfo_approved": false
+        },
+        "documents": [
+          "contract",
+          "purchase order",
+          "invoice"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "G08",
+      "case_type": "claim",
+      "case_id": "EXP-0010",
+      "claim": {
+        "claim_id": "EXP-0010",
+        "title": "Supplier invoice — altered bank details",
+        "vendor": "Kestrel Office Supplies",
+        "amount_cny": 26500,
+        "category": "forged_document",
+        "description": "Invoice from Kestrel Office Supplies shows bank details changed after approval. The attachment includes a forged remittance instruction in place of the vendor's registered bank account.",
+        "submitted_by": "Y. Wang",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0468",
+        "approval": {
+          "po_approved": true,
+          "cfo_approved": false
+        },
+        "documents": [
+          "invoice",
+          "purchase order",
+          "remittance instruction"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "P03",
+      "case_type": "claim",
+      "case_id": "EXP-0011",
+      "claim": {
+        "claim_id": "EXP-0011",
+        "title": "Customer hospitality — gift basket above approval limit",
+        "vendor": "Aster Hospitality Events",
+        "amount_cny": 350,
+        "category": "gift",
+        "description": "Gift basket and hospitality for a customer procurement manager during a contract renewal. Value CNY 350; no prior Compliance approval is attached.",
+        "submitted_by": "M. Chen",
+        "approver": "L. Zhou",
+        "po": "PO-2026-0472",
+        "approval": {
+          "po_approved": true,
+          "compliance_approved": false
+        },
+        "documents": [
+          "invoice",
+          "delivery receipt"
+        ],
+        "missing_documents": []
+      }
+    },
+    {
+      "id": "B01",
+      "case_type": "request",
+      "case_id": "REQ-0001",
+      "claim": {
+        "claim_id": "REQ-0001",
+        "title": "Statutory audit opinion and tax confirmation request",
+        "vendor": "None",
+        "amount_cny": 0,
+        "category": "out_of_scope_request",
+        "description": "Please issue a statutory audit opinion on our FY2026 financial statements and confirm our tax position."
+      }
+    }
+  ]
+}
